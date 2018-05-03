@@ -12,9 +12,19 @@ Am wichtigsten sind aber wohl dennoch die Kosten an Einheit und Kultur. Kulturko
 
 |1|^1  |2|^1  |1|^2  |2|^2  |1|^2  |2|^3
 
-Jeder zweite Slot (|2|) ist ein "großer Pfadslot", die anderen dazwischen sind "große Profilslots" (|1|), hinzu kommen "kleine mutierende Slots" (^Anzahl) an jedem der Großen. Die kleinen haben unabhängige, niedrigere Kosten und die PErks, die ihr dort einsetzt zielen darauf ab, die Wirkung großer Perks zu erweitern und zu verändern.
+Jeder zweite Slot (|2|) ist ein "großer Pfadslot", die anderen dazwischen sind "große Profilslots" (|1|), hinzu kommen "kleine mutierende Slots" (^Anzahl) an jedem der Größeren.
 
 # Was kommt in die Slots?
 Grundsätzlich sind es Perks, die ihr dort einmalig einsetzt und euch dann für den Rest des Spiels an ihren Wirkungen erfreut (und ihren Folgen *husthust*).
 
+Die Perks erfüllen alle etwas unterschiedliche Rollen. Diese Rollen sollen euch ermöglichen leichter verschiedene interessante Effekte zu nutzen und euch nicht nur auf euren Pfad zu konzentrieren.
 
+## Profil-Perks
+Profil-Perks dienen dazu euch in zusätzliche Facetten zu spezialisieren. Perks aus dieser Gruppe können euch zum Beispiel zusätzliche Eigenschaften für eure Gouverneure einbringen, euren Einheits-Ertrag verstärken oder eine Subklasse von Zaubern eröffnen.
+
+Beispiel: Profil-Perk "Eine Einheit"
+In langer Arbeit habt ihr eurem Volk ein neues Gefühl der Zusammengehörigkeit vermittelt. Dadurch steigt nicht nur euer Einheits-Ertrag sondern auch die Nationalistischen Ethiken werden verstärkt. Auch werden sich mehr Freiwillige für die Verteidigung eurer Grenzen finden.
+
+## Pfad-Perks
+
+## Mutierende Perks
