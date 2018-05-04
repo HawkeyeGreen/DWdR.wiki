@@ -36,4 +36,8 @@ Kombi-Pfade können von 2 Startpfaden aus erreicht werden (entweder nach dem 1. 
 ###  Fokus: NaWi
 ![Abbildung der Pfade im Bereich "NaWi"](https://github.com/HawkeyeGreen/DWdR_Ressources/blob/master/NaWi%20Pfade.jpg)
 
+### Fokus: Magie
+![Abbildung der Magie-Pfade](https://github.com/HawkeyeGreen/DWdR_Ressources/blob/master/Magie.png)
+
+
 ## Mutierende Perks
