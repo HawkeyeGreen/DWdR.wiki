@@ -14,6 +14,8 @@ Am wichtigsten sind aber wohl dennoch die Kosten an Einheit und Kultur. Kulturko
 
 Jeder zweite Slot (|2|) ist ein "großer Pfadslot", die anderen dazwischen sind "große Profilslots" (|1|), hinzu kommen "kleine mutierende Slots" (^Anzahl) an jedem der Größeren.
 
+Diese Reihe dort oben ist im Übrigen ein Slotset. Von diesen Slotsets erhaltet ihr bis zu 4 Stück (könnt also auch bis zu 4 Pfade vervollständigen oder viele einzelne Abschnitte von Pfaden erwerben... ist mir egal). Allerdings könnt ihr erst ein neues Set erwerben, wenn ihr ein altes 'abgeschlossen' habt. Das Öffnen des neuen verhindert dann auch, dass ihr eure mutierenden Perks im alten Set ändern könnt. Das alte Set ist dann versiegelt und bleibt wie es ist. Dadurch habt ihr immer nur ein Slotset.
+
 # Was kommt in die Slots?
 Grundsätzlich sind es Perks, die ihr dort einmalig einsetzt und euch dann für den Rest des Spiels an ihren Wirkungen erfreut (und ihren Folgen *husthust*).
 
@@ -34,6 +36,15 @@ Wie ihr unten erkennen könnt, gibt es 3 Startpfade von denen ihr euch los entwi
 Kombi-Pfade können von 2 Startpfaden aus erreicht werden (entweder nach dem 1. oder nach dem 2. Perk) während der Zentralpfad von allen Startpfaden nach dem 1. oder 2. Perk zugänglich ist.
 
 ###  Fokus: NaWi
+Der Fokuspfad für NaWi steht jeder Nation zur Verfügung deren Forschungsambitionen mindestens 0.5 Punkte stark in Richtung
+NaWi gerichtet ist.
+
+Die drei Startpfade des NaWi-Pfad sind Biologie, Robotik und Ingenieurswesen. 
+Aus diesen drei enstehen die Kombi-Pfade für Lebende Superstrukturen, hochautomatisierte Supermaschinen
+und der Kybernetik-Pfad.
+
+Kybernetik hat eine starke Symbiose mit dem Biotik-Pfad aus den Mischpfaden.
+
 ![Abbildung der Pfade im Bereich "NaWi"](https://github.com/HawkeyeGreen/DWdR_Ressources/blob/master/NaWi%20Pfade.jpg)
 
 ### Fokus: Magie
@@ -41,3 +52,10 @@ Kombi-Pfade können von 2 Startpfaden aus erreicht werden (entweder nach dem 1. 
 
 
 ## Mutierende Perks
+
+# Die Pfade, Pfadgruppen und das zu Grunde liegende Konzept
+Pfade beschreiben Perks, die aufeinander aufbauen, sich dabei ergänzen und gegenseitig verstärken. Pfade enthalten dabei eine Vielzahl von Pfad-Perks. Wobei stets nur einer die Wurzel des Pfades darstellt, aber auf den höheren Ebenen durchaus mehr zur Auswahl stehen können. Zusätzlich schalten Pfade mutierende Perks und synergierende Profil-Perks frei.
+
+Pfadgruppen habt ihr oben schon gesehen. Die Fokus-Pfade der Wissenschaftsrichtungen sind Pfadgruppen. Eng miteinander verknüpfte Pfade, die Kombi-Pfade und zentrale Pfade haben sind Pfadgruppen. Diese Gruppen sind nicht unbedingt abgeschlossen, weisen aber in sich immer die höchste Anzahl an Verbindungen auf.
+
+Ein Beispiel dafür, dass Pfadgruppen nicht abgeschlossen sein müssen, stellen die Synergie-Pfade der Wissenschaften wie Biotik dar. Biotik wird verfügbar, wenn man sowohl Magie als auch NaWi in seinen Ambitionen hat und hat Verbindungen sowohl in die Kybernetik als auch in die magischen Pfaden.
