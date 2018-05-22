@@ -52,6 +52,10 @@ Kybernetik hat eine starke Symbiose mit dem Biotik-Pfad aus den Mischpfaden.
 
 
 ## Mutierende Perks
+Mutierende Perks bringen Modifikatoren für Pfad- und Profilperks mit sich. Sie bringen meistens selbst keine neue Effekte mit sich, sondern erweitern die aus einem Profil- oder Pfadperk. Mutierende Perks werden in der Regel durch das Wählen eines bestimmten Profil- oder Pfadperks freigeschaltet und meistens sind sie dann auch dafür gemacht diesen Perk zu modifizieren.
+
+Diese Modifikation kann sein, dass ein Teileffekt des Perks verstärkt oder abgeschwächt wird, es kann aber auch sein, dass ein Feature, dass der Perk aktiviert, durch den Mutierenden Perk in seiner Arbeitsweise verändert wird.
+Die meisten mutierenden Perks können wieder entfernt werden, solange das Slotset noch offen ist.
 
 # Die Pfade, Pfadgruppen und das zu Grunde liegende Konzept
 Pfade beschreiben Perks, die aufeinander aufbauen, sich dabei ergänzen und gegenseitig verstärken. Pfade enthalten dabei eine Vielzahl von Pfad-Perks. Wobei stets nur einer die Wurzel des Pfades darstellt, aber auf den höheren Ebenen durchaus mehr zur Auswahl stehen können. Zusätzlich schalten Pfade mutierende Perks und synergierende Profil-Perks frei.
