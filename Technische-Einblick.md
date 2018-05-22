@@ -26,4 +26,9 @@ Und auf einem anderen Effekt folgendes:
 Effekt: Bonus auf Produktion
 +4 TotalAdditiv
 
-Denn während der TotalAdditiv immer gleich sein wird (völlig egal welche Faktoren durch andere Effekte entstehen)
+Denn während der TotalAdditiv immer gleich sein wird (völlig egal welche Faktoren durch andere Effekte entstehen), werden die Additiven Effekte der inneren Schichten stets durch die Multiplikatoren beeinflusst. Ob das gut oder schlecht ist, werdet ihr selbst entscheiden müssen ;)
+
+# Generierung und Verwaltung des Hyperlane-Netzwerkes
+Das Hyperlane-Netzwerk stellt all jene Pfade in eurem Universum dar, die von Schiffen mit Hyperlane-Antrieb beflogen werden können. Erstellt wird das Netzwerk, nachdem die Galaxie erstellt wurde.
+
+Die verschiedenen Ebenen des Netzwerkes werden durch Graphen repräsentiert. Bis auf die Schattenwege ("Shadow Lanes") sind alle Graphen ungerichtet.
