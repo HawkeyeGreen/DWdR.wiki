@@ -12,3 +12,18 @@ Liste der Modify-Typen
  3. Additiv II -           'Strong Additiv' -         :add_2
  4. Multiplikativ II -     'Strong Mulitplikator' -    :mult_2
  5. Additiv III -          'TotalAdditiv' -           :add_3
+
+Dadurch können Effekte besonders leicht eingestellt werden, ob sie durch bestimmte andere Effekte betroffen werden,
+oder nicht. Ein TotalAdditiv wird nie von einem Multiplikator betroffen werden, während ein BasicAdditiv von allen Multiplikatoren betroffen wird.
+
+## Was bedeutet das für mich?
+Mit diesen Informationen könnt ihr euch erklären, was es bedeutet, wenn an einem Effekt im Spiel zum Beispiel folgendes angegeben ist:
+
+Effekt: Bonus auf Produktion
++2 BasicAdditiv
+
+Und auf einem anderen Effekt folgendes:
+Effekt: Bonus auf Produktion
++4 TotalAdditiv
+
+Denn während der TotalAdditiv immer gleich sein wird (völlig egal welche Faktoren durch andere Effekte entstehen)
