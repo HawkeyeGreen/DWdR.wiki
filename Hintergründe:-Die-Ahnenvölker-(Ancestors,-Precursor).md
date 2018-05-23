@@ -1,6 +1,22 @@
-# vor vielen Aeonen - Die Präthorianer
-Vor ewigen Zeit waren die Präthorianer die fortgeschrittenste Spezies von der heute noch Zeugnisse verblieben sind. Ihre Fertigkeiten waren so ausgeprägt, dass es heißt, dass selbst die grundlegendsten Naturgesetze sich ihrem Willen beugen mussten. Doch die Legenden erzählen auch, dass dieses Tuen nicht ohne Folgen war und das sieben Kreaturen von jenseits unserer Dimensionen erschienen und nahezu alles Leben in dieser Dimension auslöschten.
-# vor ~ 50.000 Jahren - Die Protheaner
+# Die großen Ahnenvölker
+Diese Völker drückten einst der Galaxie ihren Stempel auf. Sie haben großartiges (und grässliches) vollbracht und so viele Welten für immer verändert. Ihr Spuren werdet ihr an den unglaublichsten Orten während eurer Erkundungen und Expansionen entdecken und womöglich kann eines eurer Völker in die Fußstapfen dieser großen Vorbilder treten.
 
-# zwischen 30.0000 und 20.000 Jahren - Die Archonen
-# vor ~ 10.000 Jahren - Die Orokin
+## vor vielen Aeonen - Die Präthorianer
+Vor ewigen Zeit waren die Präthorianer die fortgeschrittenste Spezies von der heute noch Zeugnisse verblieben sind. Ihre Fertigkeiten waren so ausgeprägt, dass es heißt, dass selbst die grundlegendsten Naturgesetze sich ihrem Willen beugen mussten. Doch die Legenden erzählen auch, dass dieses Tuen nicht ohne Folgen war und das sieben Kreaturen von jenseits unserer Dimensionen erschienen und nahezu alles Leben in dieser Dimension auslöschten.
+Den Präthorianern schriebt man zu, dass sie das Massenportal- und Wurmportalnetzwerk errichtet haben und eine Vielzahl der Hyperlanes ebenfalls von ihnen geschaffen wurde. Darüber hinaus findet man immer noch eine Vielzahl von technologischen Artefakten, obwohl weit über 70.000 Jahre vergangen sein müssen.
+
+## vor ~ 50.000 Jahren - Die Protheaner
+Es hat den Anschein, dass die Protheaner in irgendeiner Form verwandt mit den letzten der Präthorianer waren. Niemand kann bis jetzt sagen, ob diese Verwandtschaft einzig in ihren ähnlichen Kulturen und Sprachen liegt oder auch biologisch verwurzelt ist.
+Die Protheaner waren auf jeden Fall ein ausgesprochen hochentwickeltes Volk, dass seine dominante Herrschaft über die gesamte Galaxie ausgebreitet hat. Anders als bei den Präthorianern sind ihre Technologien durchaus durchschaubar und viele protheanische Entwicklungen sind heute wieder im Einsatz für ganz neue Herren.
+Die Protheaner sind sehr plötzlich und anscheinend gewaltvoll von der Bühne der Galaxie verschwunden... Man kann immer noch nicht genau sagen wodurch oder wie lange der Prozess gedauert hat.
+
+## zwischen 30.0000 und 20.000 Jahren - Die Archonen
+Von den Archonen selbst ist kaum etwas geblieben, aber ihre Maschinenwesen und automatisierten Einrichtungen sind bis heute überwiegend funktionstüchtig geblieben. Dadurch kann man regelmäßig auf diese Dinge treffen und staunen über die außergewöhnliche Verknüpfung von Naturwissenschaften und Magie in diesen Dingen.
+Leider weiß man nicht, wie diese hochentwickelte Zivilisation am Zenit ihres Reiche untergehen konnte, aber vielleicht wird man das ja irgendwann einmal verstehen.
+
+## vor ~ 10.000 Jahren - Die Orokin
+Die Orokin entwickelten eine Hochkultur, wie es sie nur selten gibt. Auf ihrem Zenit hatten sie Technologien der Biologie perfektioniert und ihre hochentwickelte Sprache und Kultur in der ganzen Galaxie verteilt. Aus ihrer Zeit stammen auch die Legenden von machtvollen Wächtern und Kriegern, die für die Orokin alle bis auf eine namenlose Gefahr besiegen konnten.
+Was auch immer die Orokin--Wächter besiegen konnte... Lasst unn hoffen, dass es nie wieder kommen wird.
+
+# Die regionalen Ahnen
+Über die großen Ahnen hinaus existieren auch Völker, die nie über ihren Sektor hinaus expandiert haben (oder nur sehr kurz) und so ihr Einfluss stets auf ihren Sektor beschränkt blieb. Auch diese Ur-Völker können für besondere PoIs und Quest erzeugen und euch Geheimnisse der Vergangenheit entdecken lassen. Einige Beispiele werden bald folgen...
