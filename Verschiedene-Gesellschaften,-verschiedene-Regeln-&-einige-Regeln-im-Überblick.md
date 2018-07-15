@@ -1,0 +1,6 @@
+In DWdR ist es sehr wichtig, wie die Gesellschaft eures Volkes aussieht, denn das entscheidet darüber mit welchen Regeln ihr in den Bereichen Regierung, Forschung und Wirtschaft konfrontiert seid.
+Ein Volk von austauschbaren, nicht unterscheidbaren Computerwesen, wird ganz andere Parameter zu betrachten haben, um Forschung voranzutreiben als es ein Volk von individuellen Bio-Lebewesen hat.
+
+# Forschung
+Für alle Völker gleich gilt, dass Technologien erlangt werden, indem man genug Tech-Punkte generiert hat, die man in die Tech investiert hat. Das funktioniert also genauso wie in den anderen Rundenspielen. Allerdings sind Technologien dieses Mal noch stärker klassifiziert. Zum Beispiel wäre eine Technologie "Plasma-Antrieb" eingeteilt als Wendepunkt-Technologie, als Wurzel-Technologie des Tech-Baums "Plasma-Antriebe" sie wäre eine Plasma-, Antriebe- und Raumschiffs-Technologie. Sie hätte vielleicht als Kontra-Technologien magische Antriebe, karmale Antriebe, biologische Antriebe und andere NaWi-Tech-Antriebe.
+Ihr seht also eine Vielzahl von Einordnungen, die eine einzelne Tech hat. Warum schreibe ich das an dieser Stelle? Ganz einfach, weil es hilft einige Unterschiede zwischen den verschiedenen Systemen später zu verstehen.
