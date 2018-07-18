@@ -2,31 +2,14 @@
 ## Wie kommt der 'Echte' Werte heraus?
 Jeder Wert im Rundenspiel, auf den Effekte einen Einfluss haben können, wird vor seiner Nutzung wie folgt berechnet:
 
-`((((value + add_1) * mult_1) + add_2) * mult_2) + add_3`
+Alle Effekte, die als 'Basismodifikatoren' gelten werden als erstes auf den Wert gerechnet. Dabei werden alle diese Effekte separat gegen die Basis gerechnet.
+Wenn also ein Basis-Mod '+4' und einer '+10%' gegen einen Basiswert von 100 gerechnet werden, dann kommt 114 heraus. Einmal +4 und einmal +10.
 
-Direkt aus den Kommentaren im Code kommt diese freundliche Liste ^-^
+Dann werden sogenannte 'Innere Modifikatoren' gegen die Basis mit allen Basismods gerechnet. Im obigen Beispiel werden also alle InMods gegen 114 gerechnet.
 
-Liste der Modify-Typen
- 1. Additiv I -            'Basic Additiv' -           :add_1
- 2. Multiplikativ I -      'Inner Multiplikator' -     :mult_1
- 3. Additiv II -           'Strong Additiv' -         :add_2
- 4. Multiplikativ II -     'Strong Mulitplikator' -    :mult_2
- 5. Additiv III -          'TotalAdditiv' -           :add_3
+Die 'Äußeren Modifikatoren' wiederum werden gegen alle inneren Mods + Basis + Basismods gerechnet.
 
-Dadurch können Effekte besonders leicht eingestellt werden, ob sie durch bestimmte andere Effekte betroffen werden,
-oder nicht. Ein TotalAdditiv wird nie von einem Multiplikator betroffen werden, während ein BasicAdditiv von allen Multiplikatoren betroffen wird.
-
-### Was bedeutet das für mich?
-Mit diesen Informationen könnt ihr euch erklären, was es bedeutet, wenn an einem Effekt im Spiel zum Beispiel folgendes angegeben ist:
-
-Effekt: Bonus auf Produktion
-+2 BasicAdditiv
-
-Und auf einem anderen Effekt folgendes:
-Effekt: Bonus auf Produktion
-+4 TotalAdditiv
-
-Denn während der TotalAdditiv immer gleich sein wird (völlig egal welche Faktoren durch andere Effekte entstehen), werden die Additiven Effekte der inneren Schichten stets durch die Multiplikatoren beeinflusst. Ob das gut oder schlecht ist, werdet ihr selbst entscheiden müssen ;)
+Wahrscheinlich werdet ihr im fertigen Spiel primär Innere Modifikatoren vorfinden und nur in Ausnahmen werdet ihr welche von den anderen beiden Typen haben.
 
 # Generierung und Verwaltung des Hyperlane-Netzwerkes, der Astralpfade und der karmal-verknüpften Systeme
 Es gibt eine Reihe von Antrieben, die nur auf festen Pfaden von System zu System reisen können. Um diese Pfade effektiv technisch repräsentieren zu können, verwendet das SL-Tool Graphen. [(Was Wikipedia dazu sagt)](https://de.wikipedia.org/wiki/Graph_(Graphentheorie))
