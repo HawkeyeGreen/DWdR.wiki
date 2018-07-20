@@ -28,7 +28,8 @@ Die Synthoian waren vor über 4.000 Jahren das führende Volk im Silberaugen-Neb
 ## 1. Liga
 ## Vultaum
 ## Wes'tara
-
+Die Wes'tara waren eine hochentwickelte Maschinenintelligenz, welche aus den überlebenden Androiden der apokalyptischen Selbstzerstörung ihrer biologischen Erschaffer entstand. Die Wes'tara waren anders als viele andere höheren Maschinenwesen kein kontinuierliches Gesamtbewusstsein sondern eine Menge diskreter Individuen, die über eine begrenzte Vernetzung verfügten.
+Eine Vielzahl der heutigen Megastrukturen, die die Kernregion der Hauptgalaxie umgeben, entstammen ihrer Hauptphase, in der sie großartige Ingenieursleistungen vollbrachten. Vor etwas weniger als 1.500 Jahren verschwanden sie allerdings plötzlich von der galaktischen Bildfläche und niemand weiß weshalb oder wohin.
 ## Issarian
 ## Nyr-Varh
 ## Yuht
