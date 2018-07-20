@@ -11,7 +11,7 @@ Die Protheaner waren auf jeden Fall ein ausgesprochen hochentwickeltes Volk, das
 Die Protheaner sind sehr plötzlich und anscheinend gewaltvoll von der Bühne der Galaxie verschwunden... Man kann immer noch nicht genau sagen wodurch oder wie lange der Prozess gedauert hat.
 
 ## zwischen 30.0000 und 20.000 Jahren - Die Archonen
-Von den Archonen selbst ist kaum etwas geblieben, aber ihre Maschinenwesen und automatisierten Einrichtungen sind bis heute überwiegend funktionstüchtig geblieben. Dadurch kann man regelmäßig auf diese Dinge treffen und staunen über die außergewöhnliche Verknüpfung von Naturwissenschaften und Magie in diesen Dingen.
+Von den Archonen selbst ist kaum etwas geblieben, aber ihre Maschinenwesen und automatisierten Einrichtungen sind bis heute überwiegend immer noch funktionstüchtig. Dadurch kann man regelmäßig auf diese Dinge treffen und staunen über die außergewöhnliche Verknüpfung von Naturwissenschaften und Magie in diesen Maschinen.
 Leider weiß man nicht, wie diese hochentwickelte Zivilisation am Zenit ihres Reiche untergehen konnte, aber vielleicht wird man das ja irgendwann einmal verstehen.
 
 ## vor ~ 10.000 Jahren - Die Orokin
