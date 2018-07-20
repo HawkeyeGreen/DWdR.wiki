@@ -24,9 +24,11 @@ Was auch immer die Orokin--Wächter besiegen konnte... Lasst unn hoffen, dass es
 Die Merkarack dominierten vor etwa 2.500 Jahren die "Äußere Trasse" (Äußerer Teil einer der Armee der Hauptgalaxie). Sie waren eine hochentwickelte Nation, welche ein besonderes Augenmerk auf Robotik, Kybernetik und Augmentationen legte. Sehr viel mehr ist im Moment nicht bekannt, aber vielleicht findet ja jemand Hinweise auf sie und die sagenumwobene 1.Kolonie, die angeblich das technologische und kulturelle Zentrum des späten Merkarack Reiches darstellte.
 ## Cybrex
 ## Synthoian
+Die Synthoian waren vor über 4.000 Jahren das führende Volk im Silberaugen-Nebel (einer großen Wolke in der Mitte der Hauptgalaxie). Besonders herausragend sollen ihre psionischen Fähigkeiten sowie die enge telepathische Verbindung innerhalb ihres Volkes gewesen sein. In den Legenden über sie heißt es, dass ihre führende Köpfe aber immer mehr im Limbus und im Nether versunken seien, bis die heilige Monarchie ohne Führung dastand und das Reich im Chaos versank. Inwieweit das der Wahrheit entspricht und vor allem, weshalb man bis heute viele Welten der Synthoian nicht gefunden hat, bleibt ungeklärt...
 ## 1. Liga
 ## Vultaum
 ## Wes'tara
+
 ## Issarian
 ## Nyr-Varh
 ## Yuht
