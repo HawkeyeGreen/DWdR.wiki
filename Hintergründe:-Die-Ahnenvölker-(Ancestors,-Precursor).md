@@ -19,4 +19,15 @@ Die Orokin entwickelten eine Hochkultur, wie es sie nur selten gibt. Auf ihrem Z
 Was auch immer die Orokin--Wächter besiegen konnte... Lasst unn hoffen, dass es nie wieder kommen wird.
 
 # Die regionalen Ahnen
-Über die großen Ahnen hinaus existieren auch Völker, die nie über ihren Sektor hinaus expandiert haben (oder nur sehr kurz) und so ihr Einfluss stets auf ihren Sektor beschränkt blieb. Auch diese Ur-Völker können für besondere PoIs und Quest erzeugen und euch Geheimnisse der Vergangenheit entdecken lassen. Einige Beispiele werden bald folgen...
+Über die großen Ahnen hinaus existieren auch Völker, die nie über ihren Sektor hinaus expandiert haben (oder nur sehr kurz) und so ihr Einfluss stets auf ihren Sektor beschränkt blieb. Auch diese Ur-Völker können für besondere PoIs und Quest erzeugen und euch Geheimnisse der Vergangenheit entdecken lassen.
+## Merkarack
+Die Merkarack dominierten vor etwa 2.500 Jahren die "Äußere Trasse" (Äußerer Teil einer der Armee der Hauptgalaxie). Sie waren eine hochentwickelte Nation, welche ein besonderes Augenmerk auf Robotik, Kybernetik und Augmentationen legte. Sehr viel mehr ist im Moment nicht bekannt, aber vielleicht findet ja jemand Hinweise auf sie und die sagenumwobene 1.Kolonie, die angeblich das technologische und kulturelle Zentrum des späten Merkarack Reiches darstellte.
+## Cybrex
+## Synthoian
+## 1. Liga
+## Vultaum
+## Wes'tara
+## Issarian
+## Nyr-Varh
+## Yuht
+## Hoch-Lyrum
