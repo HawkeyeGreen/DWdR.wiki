@@ -1,5 +1,5 @@
 # Der grundlegende Aufbau
-Die Hauptgalaxie Auriga ist eine große Spiralgalaxie, die derzeit auf eine Kollision mit ihrer kleineren Schwestergalaxie zu driftet. Um sie herum kreisen einige Sternenhaufen, die durch die Nähe zur Nachbargalaxie im Moment teils bizarre Bahnen vollziehen. Reist man weit genug von der Auriga fort, so stößt man auf die kaum verstandene Grenze des 'Schleiers'. Ein mit blossen Auge für die meisten höheren Lebensformen unsichtbare, aber durchaus stabile Grenzfläche, die den normal bereisbaren Raum von der verwirrenden, kaum von Sensoren erfassbaren Ungewissheit des Schleierraums trennt.
+Die Hauptgalaxie Auriga ist eine große Spiralgalaxie, die derzeit auf eine Kollision mit ihrer kleineren Schwestergalaxie Capella zu driftet. Um sie herum kreisen einige Sternenhaufen, die durch die Nähe zur Nachbargalaxie im Moment teils bizarre Bahnen vollziehen. Reist man weit genug von der Auriga fort, so stößt man auf die kaum verstandene Grenze des 'Schleiers'. Ein mit blossen Auge für die meisten höheren Lebensformen unsichtbare, aber durchaus stabile Grenzfläche, die den normal bereisbaren Raum von der verwirrenden, kaum von Sensoren erfassbaren Ungewissheit des Schleierraums trennt.
 
 Die Enden der 4 großen Spiralarme und kleineren 'Nebenarme' fransen zum Rand von Auriga immer mehr aus, während sie zum Kern hin zu einer dichten Fläche von Systemen und Anhäufungen von Systemen zusammenlaufen. Der eigentliche Kern der Galaxie ist dabei eine hochgefährliche Region mit einem extrem großen Schwarzen Loch im Zentrum, das die Galaxie beisammen hält und somit auch alles im Lot.
 
@@ -15,4 +15,10 @@ Das Großreich Karaskar unterhält mehrere stark bemannte Kampfstationen in den 
 
 ## Die Terminus und Äußeren Rand-Systeme
 Die Spitze des längsten Galaxiearmes bilden die Äußeren Terminusgebiete, welche wiederum über eine Menge von Hyperlanes mit den sogenannten Inneren Terminusgebieten verbunden sind. Die Inneren Terminusgebiete liegen kurz vor dem Ende eines Nachbararmes und laufen in die Äußeren Randgebiete aus.
-Die drei Regionen unterscheiden sich politisch kaum, denn in allen dreien herrscht eine extreme Wut auf die andere Regionen der Galaxie vor. Aus unerfindlichen Gründen 
+Die drei Regionen unterscheiden sich politisch kaum, denn in allen dreien herrscht eine extreme Wut auf die andere Regionen der Galaxie vor. Aus unerfindlichen Gründen sind die Systeme in dieser Region chaotischer als im Rest der Galaxie und die wenigen Nationen, die sich aus den ständigen Kleinkriegen und Überfällen zu formen schaffen, sind meist despotisch oder autoritär.
+
+## Die Kernregion von Auriga
+Zwei Galaxien, zwei Kerne. Allerdings spricht man bei 'Der Kernregion' in der Regel von der Aurigas. Bei der Kernregion handelt es sich um eine große Region um den galaktischen Kern (welcher selbst nicht mehr dazu zählt) in der sich die Spiralarme Aurigas zu einer Fläche vereinen.
+
+## Die Kernregion von Capella
+Anders als Aurigas Galaxiekern befindet sich im Zentrum von Capella kein supermassives Schwazes Loch.
