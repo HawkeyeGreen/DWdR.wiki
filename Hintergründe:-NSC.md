@@ -1,0 +1,17 @@
+# Die drei Orden
+Auf der Zitadelle in der Zentralregion von Auriga haben drei großen Orden ihren Sitz. Diese Gruppierungen behaupten von sich bereits seid Urzeiten aktiv zu sein und an den Geschicken der Galaxie beteiligt zu sein.
+## Der Kurator-Orden
+Dieser Orden behauptet bereits seid den Präthorianern aktiv zu sein. Die aktuellen großen Spieler in ihrem Geschäft bestätigen das auf Anfrage auch stets. Ob das nur dazu dient den Ruf des Ordens zu stärken oder nicht sei dahingestellt... Auf jeden Fall verfolgt der Orden das Ziel das Wissen über das Universum zu versammeln (berühmt-berüchtigt ist in diesem Kontext insbesondere die Arbeit des Cephalon Simaris) und auch wieder alle daran entsprechend ihren Qualifikationen teilhaben zu lassen. Dafür bieten sie Services an, die Nationen wahrnehmen können, um ihre Forschung zu verbessern oder über die Gefahren der Galaxie informiert zu werden (in diesem Sinne verwalten sie mit dem Kurator Nachrichten Netzwerk auch das größte News Medium aller bekannten Zivilisationen).
+
+Sehr bekannt ist auch ihre Tendenz dazu geeignete Wissenschaftler anzuwerben und unter ihre Fittiche zu nehmen, um ihre eigenen Forschungen voranzutreiben.
+Der Kurator-Orden ist der offizielle Gründer der interstellaren Akademie auf der Zitadelle, welche nur Schüler der fortgeschrittensten Zivilisationen aufnimmt und aus ihnen regelmäßig großartige Vorbilder für alle macht.
+## Die Wächter der Ordnung
+Viele Nationen fühlten sich wohl schon nicht ganz ernst genommen vom Kurator-Orden, um feindliche Aktionen gegen die Zitadelle und den Orden auszuschließen wurden die Wächter der Ordnung ins Leben gerufen, welche im Zitadellen-Sektor auf die Einhaltung der Gesetze der Orden achtet. Inzwischen beschützen sie auch die Vertretungen der freien Nationen auf der Zitadelle und deren diplomatische Aktionen.
+
+Vermutlich sind die Wächter seid der Prethorianer-Zeit aktiv und sie haben eine strenge imperiale Verwaltungsstruktur und eine starke Flotte mit mehreren Schiffen der Dreadnought und Behemoth-Klassen. Berühmtheit erlangte wohl aber nur die Prime Ascension als stärkstes Schiff der Galaxy-Klasse.
+
+Die Wächter führen die militärische Ausbildung an der Akademie durch. Viele große Admirale und Generale sind dort schon ausgebildet worden.
+## Die Orokin-Liga
+Aus der Hochkultur der Orokin entstand diese Organisation die sich der kulturellen Entwicklung in der Galaxie widmet. Sie vereint dabei all die kleinen freigeistigen Stadtplaneten, Kleinnationen und Freistationen unter sich, die schon immer in den Sektoren sich für kulturelle Entwicklung engagiert haben. Die Orokin-Liga gilt als unkomplizierter Haufen mit einer losen Hierarchie und schwankenden Wertvorstellungen.
+
+Die Liga ist der jüngste Zitadellen-Orden und wohl auch noch nicht ganz fertig in seiner Entwicklung. Regelmäßig verändern sich gewaltige Teile seiner Struktur. Insbesondere seine Rolle in der Akademie ist noch nicht klar und scheint sich alle paar Jahrzehnte zu verschieben.
