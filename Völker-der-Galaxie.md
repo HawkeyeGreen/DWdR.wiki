@@ -13,6 +13,8 @@ Die Sarkis sind durchschnittlich zwischen 1.5m und 1.8m groß. Zweibeinig und an
 
 Die Gesellschaft der Sarkis kennt Individuen, wobei die Individuen keine eigenen Körper haben, sondern primär im telephatischen Netzwerk des Volkes existieren. Die Körper der Sarkis besitzen ein eigenes Bewusstsein und handeln selbstständig ohne dabei jedoch die höheren kognitiven Funktionen und Emotionen eines echten Sarkis-Geistes zu haben. In diesem Arbeitsmodus dienen sie dem Netzwerk als Knotenpunkte und dem Volk als Arbeiter.
 Die Individuen innerhalb des Netzwerkes können jederzeit jeden Körper übernehmen, wobei sie dessen Fähigkeiten massiv steigern.
+### Terraner
+Menschen. Der Ursprung der Terraner ist unbekannt innerhalb von Auriga, aber sie sind eine weiter verstreute Spezies, aus denen inzwischen viele verschiedene Reiche hervorgegangen sind. Es wird gemeinhin angenommen, dass die Orokin mit ihnen in Verbindung stehen.
 ## NH3 (Ammoniakathmosphäre; Variable Verbindung: NH3)
 ## CH4 (Methanathmosphäre; Variable Verbindung: Kohlenwasserstoffe)
 ## S, O, N / P (Schwefelsaure Verbindungen; Variable Verbindungen: H2S, H2SO3/ H2SO4, SO3, SO2)
