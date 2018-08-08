@@ -15,6 +15,10 @@ Die Gesellschaft der Sarkis kennt Individuen, wobei die Individuen keine eigenen
 Die Individuen innerhalb des Netzwerkes können jederzeit jeden Körper übernehmen, wobei sie dessen Fähigkeiten massiv steigern.
 ### Terraner
 Menschen. Der Ursprung der Terraner ist unbekannt innerhalb von Auriga, aber sie sind eine weiter verstreute Spezies, aus denen inzwischen viele verschiedene Reiche hervorgegangen sind. Es wird gemeinhin angenommen, dass die Orokin mit ihnen in Verbindung stehen.
+### Plyanada 
+Plyanada sind Katzenwesen, welche an die Umgebung ihrer künstlich-erschaffenen Gartenwelt Plyos angepasst sind. Wie alle Lebewesen, die in den Gartenwelten der Archonen entstanden sind, zeigen sie distinktive genetische Eigenheiten und sind ausgesprochen wählerisch, was ihre Lebensumgebung angeht.
+
+Plyanada sind agil und sehr individuell (insbesondere was ihre Fellstrukturen und Färbungen anbelangt).
 ## NH3 (Ammoniakathmosphäre; Variable Verbindung: NH3)
 ## CH4 (Methanathmosphäre; Variable Verbindung: Kohlenwasserstoffe)
 ## S, O, N / P (Schwefelsaure Verbindungen; Variable Verbindungen: H2S, H2SO3/ H2SO4, SO3, SO2)
