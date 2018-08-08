@@ -18,8 +18,13 @@ Die Liga ist der jüngste Zitadellen-Orden und wohl auch noch nicht ganz fertig 
 
 # NSC-Nationen
 ## Große Nationen
-# Meshtargar Konglomerat
+### Meshtargar Konglomerat
 Diese Nation von Terranern ist eine der stärksten Nationen auf der galaktischen Bühne. Die Gesellschaft im Konglomerat ist stark gespalten und zerteilt, da Klone und Halb-Klone die gesellschaftliche Basis bilden, in der ein strenges Kastensystem vorherrscht. Die Menschen dieser Ebene werden mit einem Zweck geboren auf den sie ihre gesamte Jugend vorbereitet werden, um ihn dann bis zu ihrem Tode auszuüben. Der wichtigste und größte Bereich, der von Klonen geführt wird, ist aber das Militär. Das gesamte Militär einschließlich jeglicher Führungspositionen und der Planung neuer Waffen, Schiffe usw. wird von Klonen verschiedener Qualität ausgeführt.
 
 Das Regierungsgeschäft und die höheren Berufe wiederum werden von den freien Terranern in Meshtargar ausgeführt. Sie sind frei in allen Belangen außer das sie keine Berufe aus den Klonbereichen ausüben dürfen.
 Wirtschaftlich, technologisch und militärisch ist Meshtargar **sehr stark**.
+
+### Plyanada-Wächter
+Das Katzenvolk der Plyanada sieht ihre Identität durch alle anderen Völker und Kulturen bedroht. Sie gehören zu den Völkern der künstlichen Gartenwelten, welche durch uraltes Terraforming-Equipment der Archonen erschaffen wurden und heute immer noch von den Maschinen gewartet werden.
+
+Sie halten die Archonen für gottgleiche Wesenheiten und werden ihr Erbe notfalls mit Gewalt verteidigen.
