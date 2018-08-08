@@ -27,4 +27,6 @@ Wirtschaftlich, technologisch und militärisch ist Meshtargar **sehr stark**.
 ### Plyanada-Wächter
 Das Katzenvolk der Plyanada sieht ihre Identität durch alle anderen Völker und Kulturen bedroht. Sie gehören zu den Völkern der künstlichen Gartenwelten, welche durch uraltes Terraforming-Equipment der Archonen erschaffen wurden und heute immer noch von den Maschinen gewartet werden.
 
-Sie halten die Archonen für gottgleiche Wesenheiten und werden ihr Erbe notfalls mit Gewalt verteidigen.
+Sie halten die Archonen für gottgleiche Wesenheiten und werden ihr Erbe notfalls mit Gewalt verteidigen, genauso wie ihre eigenen Kultur.
+
+Ihr Reich ist eine senatsregierte Republik und ihre Wirtschaft ist - ebenso wie ihre Gesellschaft und Kultur  - völlig nach innen gerichtet. Die Plyanada nehmen Handel primär als Last und Gefahr war, der nötig ist, um ihr Reich gesund zu halten. Sie streben entsprechend an irgendwann völlig unabhängig von anderen Nationen zu werden. Ein Ziel, das insbesondere die Handelsgesellschaften und -nationen, versuchen unerreichbar zu machen.
