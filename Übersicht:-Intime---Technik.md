@@ -1,0 +1,2 @@
+### [Antriebe](https://github.com/HawkeyeGreen/DWdR/wiki/Hintergr%C3%BCnde:-Antriebe-von-Raumschiffen)
+### [Waffen und Schilde](https://github.com/HawkeyeGreen/DWdR/wiki/Hintergr%C3%BCnde:-Waffen--und-Schildtechnologien)
