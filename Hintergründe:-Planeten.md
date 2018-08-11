@@ -63,3 +63,21 @@ Besondere Variante des Mehrzonen-Typs sind zum Beispiel:
 - Partiell belebter Planet: Nur in einer kleinen, speziellen Zone herrschen lebensfreundliche Bedingungen. Auf dem Rest des Planeten herrschen lebensfeindliche Bedingungen. Alternativ gibt es auch Planeten bei denen die größere Zone gut bewohnbar ist, während in der kleinere lebensfeindliche Bedingungen herrschen. In Sonderfällen können auch anstelle generell lebensfeindlicher Bedingungen spezielle gegen intelligentes Leben gefährliche Bedingungen wie aggressive Krankheiten vorherrschen.
 
 Ein Beispiel für so einen Planeten wäre einer, bei dem nur um dem Äquator herum eine bewohnbare Dschungelzone liegt, während nördlich und südlich davon eine lebensfeindliche Wüste liegt. Oder ein Planet der nur an den Polarzonen bewohnbar ist, während der Rest des Planeten von der Strahlung der Sonne in eine tödliche Region verwandelt wurde.
+
+#### Exotische Zonen
+Diese Zonen treten fast immer nur als Ein-Zonen-Planeten auf oder unter außergewöhnlichen  Bedingungen.
+- Toxische Zone: Starke Gifte machen dieses Gebiet nur für extremophile Lebensformen attraktiv.
+- Verstrahlte Zone: Ob durch künstliche oder natürliche Ursachen bedingt... in dieser Zone ist die Hintergrundstrahlung soviel höher, dass ihre Strahlung das herausragende Merkmal der lokalen Flora und Fauna geworden ist.
+- Makro-Pilz: Diese Region wird von einem gigantischen Fungus beherrscht. Der riesige Pilz ist über 60% der Biomasse in der Zone und verfügt über komplexe Verflechtungen mit anderen Teilen des lokalen Ökosystems.
+
+### Apokalyptische Welt
+Als "apokalyptisch" bezeichnet der Kurator-Orden all jene Welten auf denen der massive Einsatz von Massenvernichtungswaffen (egal welcher Natur) das Leben für immer verändert oder unmöglich gemacht hat. Klassischerweise entstehen sie durch einen nuklearen 'Blitzkrieg'. Viele wachsende Zivilisationen erreiche irgendwann einen Punkt an dem sich verschiedene Ideologien mit  den nötigen Mitteln gegenüber stehen, um innerhalb kürzester Zeit Feuer und Tod aufeinander niederregnen zu lassen.
+
+Darüber hinaus existieren einige apokalyptische Welten unterschiedlichen Todesgrades, welche durch natürliche Ursachen wie den Auswirkungen massiver Sonnenstürme oder der Strahlenfront einer entfernten Supernova entstanden sind.
+
+Traurige Berühmtheit erlangte die Heimwelt der Zirian: Während die ersten interstellaren Kolonien des jungen Volkes langsam wuchsen, verursachte ein immer noch nicht geklärte Phänomen ein 'kippen' der Rotationsachse eines benachbarten Neutronensterns. Die daraufhin ausgestoßene Röntgenwelle hatte mehr als die 100.000-fache Stärke der Strahlung eines normalen Sterns und tötete alles und jeden im Heimatsystem der Zirian.
+Einzig ihre Kolonisierungsregeln nach denen die wichtigsten, klügsten und geeignetsten die Kolonien gründeten führte dazu, dass ihr Volk überlebte. Dennoch wird wohl nie wieder Leben auf Zirius existieren können. 
+### Grabwelt
+Grabwelten unterliegen dem Einfluss der Necron. Nach außen erscheinen sie tote Welten leergefegt von jeglicher Form von Leben. Und das ist ja auch nicht zu weit hergeholt, doch in den tausenden Nekropolen auf diesen Welt ruhen die Necron und ihre untoten Diener in stetiger Stase nur auf einen Grund zum Erwachen wartend.
+
+_"Der Kurator-Orden rät dringend davon ab Expeditionen auf Grabwelten zu entsenden.  Trotz ihres hohen wissenschaftlichen und kulturellen Werts, gelten die Gefahren für alles Lebens als zu groß. Alle bisher unbekannten Grabwelten sind umgehend dem Kurator-Orden und dem Zitadellen-Rat zu melden._ - Meldung des Kurator-Ordens betreffend Grabwelten in Auragis.
