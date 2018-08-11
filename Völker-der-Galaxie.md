@@ -20,6 +20,8 @@ Plyanada sind Katzenwesen, welche an die Umgebung ihrer künstlich-erschaffenen 
 
 Plyanada sind agil und sehr individuell (insbesondere was ihre Fellstrukturen und Färbungen anbelangt).
 ## NH3 (Ammoniakathmosphäre; Variable Verbindung: NH3)
+### Nar-Gar
+Die Nar-Gar stammen von einem Gasplaneten mit ammoniakhaltiger Atmosphäre. Sie sind die einzige bekannte Spezies von Gasplanetenbewohnern, welche eine Entwicklung zu einer sternenfahrenden Zivilisation durchgemacht haben. Nur wenige ausgewählte Mitglieder anderer Völker haben je gesehen, wie die Nar-Gar aussehen, denn außerhalb ihrer nativen Atmosphäre tragen sie (wer hätte es gedacht): Umweltanzüge, welche für sich schon fantastische technische Wunderwerke sind, denn sie können einen extrem hohen Druck aufrechterhalten, um eine Expansion der Nar-Gar (was tödlich wäre) zu verhindern. 
 ## CH4 (Methanathmosphäre; Variable Verbindung: Kohlenwasserstoffe)
 ## S, O, N / P (Schwefelsaure Verbindungen; Variable Verbindungen: H2S, H2SO3/ H2SO4, SO3, SO2)
 ## Si, O, N/ P (Silicium Verbindungen; Variable Verbindungen: Si; SiO3)
