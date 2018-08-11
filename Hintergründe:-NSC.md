@@ -36,4 +36,18 @@ Dieses Reich befindet sich laut Kurator-Orden bereits seit mehreren tausenden Ja
 
 Klare Zeichen für die  den Niedergang sind dennoch zu sehen. Immer wieder laufen die überspezialisierten Welten in Probleme, die durch Unregelmäßigkeiten in der höchst komplexen Logistik auftreten. Die stark zentralisierte Regierung, die um einen Gottkaiser organisiert ist, kämpft mit massiver Korruption und einzig Kriege mit kleineren Nationen kann das Imperium noch führen, denn ein ausgewachsener Großkrieg gegen eine andere große Nation würde es innerhalb von Stunden in den absoluten Ruin treiben.
 
-Und doch... das Imperium besteht und mit ihm sein Einfluss auf das Mächtegleichgewicht in der Galaxie. Insbesondere einige der 'schlafenden Riesen' wie das Hochelfenreich oder die Eldar halten sich im Angesicht des magie-verabscheuenden Imperiums zurück. Nicht zu letzt wegen seiner weit fortgeschrittenen Forschung im anti-magischen Feld.
+Und doch... das Imperium besteht und mit ihm sein Einfluss auf das Mächtegleichgewicht in der Galaxie. Insbesondere einige der 'schlafenden Riesen' wie das Hochelfenreich halten sich im Angesicht des magie-verabscheuenden Imperiums zurück. Nicht zu letzt wegen seiner weit fortgeschrittenen Forschung im anti-magischen Feld.
+
+## Schlafende Riesen
+Als schlafende Reisen klassifiziert der Kurator-Orden jene Nationen, die einstmals eine Vorherrschaftsstellung inne hatten, aber sie in einem unterschiedlich lange andauernden Prozess (der Orden nennt ihn 'einschlafen') diese Stellung in weiten Teilen wieder verloren hat. Anders als gefallene oder gestorbene Riesen kann ein schlafender Riese in den Augen des Ordens seine Stellung wiedererlangen, da weite Teile des technologischen Standes erhalten blieben. Auch ist - anders als bei gefallenen Riesen - die Gefahr durch einen Angriff von Außen zerstört zu werden sehr gering.
+### Caledor
+Das Reich der Hochelfen unter der Herrschaft des derzeitigen Phönixkönig Aenarions. Einst war das Reich sehr viel großer und erstreckte sich beinahe über einen ganzen Arm Aurigas, doch in Folge des Niedergangs mussten viele Kolonien aufgegeben werden und inzwischen ist Caledor auf 9 Planeten im ehemaligen Kernsektor zusammengeschmolzen.
+
+Die Hochelfen sehen mit einer Mischung aus Abneigung und Belustigung auf die aktuellen Entwicklungen in der Galaxie. Bei vielen von ihnen herrscht immer noch der Glaube vor, dass die derzeitige Schwäche bald vorüber sei und man die Schmach, die ihnen insbesondere durch das Heilige Terranische Imperium widerfuhr gerächt werden könnte.
+
+## Gestorbene Riesen
+Von diesen einstigen Sternenimperien sind nur schwache Abbilder alten Glanzes verblieben. Bei aller Macht, die selbst diese Reste noch haben mögen, besteht keine Chance darauf, dass sie die Macht von einst zurückerlangen könnten. Gestorbene Riesen leben ständig am Rande der absoluten Auslöschung und ihre Gesellschaften sind meist brüchig und klammern sich verzweifelt an die Reste alten Glanzes.
+### Die Eldar
+Das Volk der Eldar ist nur noch schwer als zusammenhängende Gesellschaft erkennbar. Einst waren die Eldar extrem weit entwickelt in den Bereichen den Feldern des Limbus, des Immaterium, der Magie und der Karmalität. Doch bei ihren Forschungen im Immaterium kam es zu einer kaum verstandenen Katastrophe, die vom einst großartigen und vielfältigen Eldar-Imperium nur einige verstreute Kolonien sowie eine handvoll - nun nomadischer - Weltenschiffe.
+
+Voller Melancholie reisen jetzt die Weltenschiffe durch Auriga, immer auf der Suche nach Wegen ihr Volk und ihre Kultur vor dem Untergang zu bewahren und vielleicht sogar wieder ein ein Zeitalter der Renaissance zu führen.
