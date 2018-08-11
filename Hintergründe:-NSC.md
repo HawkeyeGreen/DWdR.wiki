@@ -16,6 +16,17 @@ Aus der Hochkultur der Orokin entstand diese Organisation die sich der kulturell
 
 Die Liga ist der jüngste Zitadellen-Orden und wohl auch noch nicht ganz fertig in seiner Entwicklung. Regelmäßig verändern sich gewaltige Teile seiner Struktur. Insbesondere seine Rolle in der Akademie ist noch nicht klar und scheint sich alle paar Jahrzehnte zu verschieben.
 
+# Weitere Zitadellen-Institutionen
+## Die Akademie
+Die drei Orden unterhalten eine Akademie auf der sie junge und talentierte Mitglieder aller entwickelten Zivilisationen zu mächtigen und großen Mitglieder der interstellaren Gemeinschaft ausbilden. Die Ausgebildeten schließen sich meist danach einem der Orden an oder leisten sonst wie Dienst auf der Zitadelle, um wieder etwas zurückzugeben.
+
+Jene, welche in den Dienst einer Nation treten, werden nicht selten zu den wichtigsten Mitglieder der entsprechenden Gesellschaft und leisten großartige Arbeit, um alle voranzubringen.
+
+## Der Zitadellen-Rat
+Ein Teil der großen Nationen der aktuellen Zeit hat einen großen Rat gleichberechtigter Mitglieder gegründet, um gemeinsame Regeln für das internationale miteinander zu etablieren. Im Moment erkennen aber nur ein Teil aller Nationen die Befugnisse des Rates an, so dass er noch weit von einer internationalen Allianz entfernt ist.
+
+Dennoch hat der Rat inzwischen auch einige Macht auf der Zitadelle erworben und womöglich bahnt sich langsam ein größerer Staatenbund an...
+
 # NSC-Nationen
 ## Kleine Nationen
 ### Askarion
