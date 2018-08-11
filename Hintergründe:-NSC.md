@@ -30,3 +30,10 @@ Das Katzenvolk der Plyanada sieht ihre Identität durch alle anderen Völker und
 Sie halten die Archonen für gottgleiche Wesenheiten und werden ihr Erbe notfalls mit Gewalt verteidigen, genauso wie ihre eigenen Kultur.
 
 Ihr Reich ist eine senatsregierte Republik und ihre Wirtschaft ist - ebenso wie ihre Gesellschaft und Kultur  - völlig nach innen gerichtet. Die Plyanada nehmen Handel primär als Last und Gefahr war, der nötig ist, um ihr Reich gesund zu halten. Sie streben entsprechend an irgendwann völlig unabhängig von anderen Nationen zu werden. Ein Ziel, das insbesondere die Handelsgesellschaften und -nationen, versuchen unerreichbar zu machen.
+
+### Das Heilige Terranische Imperium
+Dieses Reich befindet sich laut Kurator-Orden bereits seit mehreren tausenden Jahren auf dem absteigendem Ast und wird gewisse _bald_ als neu-klassifiziert werden müssen als _Sterbender Riese_. Dennoch weigert sich das Imperium konsequent unterzugehen. Stattdessen hat es erst kürzlich einige Separatisten in seinen Randsektoren gewaltsam mit der Faust der Imperialen Garde und Hilfe seiner recht ... selbstständigen Inquisition niedergeschlagen.
+
+Klare Zeichen für die  den Niedergang sind dennoch zu sehen. Immer wieder laufen die überspezialisierten Welten in Probleme, die durch Unregelmäßigkeiten in der höchst komplexen Logistik auftreten. Die stark zentralisierte Regierung, die um einen Gottkaiser organisiert ist, kämpft mit massiver Korruption und einzig Kriege mit kleineren Nationen kann das Imperium noch führen, denn ein ausgewachsener Großkrieg gegen eine andere große Nation würde es innerhalb von Stunden in den absoluten Ruin treiben.
+
+Und doch... das Imperium besteht und mit ihm sein Einfluss auf das Mächtegleichgewicht in der Galaxie. Insbesondere einige der 'schlafenden Riesen' wie das Hochelfenreich oder die Eldar halten sich im Angesicht des magie-verabscheuenden Imperiums zurück. Nicht zu letzt wegen seiner weit fortgeschrittenen Forschung im anti-magischen Feld.
