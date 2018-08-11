@@ -21,10 +21,14 @@ Man kann die klassischen Reisezauber weit genug entwickeln, um sei mit entsprech
 Diese Art zu reisen hat einen erheblichen Vorteil: Sie geschieht nahezu sofort. Die Schiffe legen keine echte Strecke zurück und so lässt sich solche ein Sprung nur vor dem Reisen am Startort oder während der kurzen Materialisierung am Zielort unterbinden.
 ## Astralpfad (Magie)
 Astralpfaden sind besondere Ströme großer magischer Energie von manchen auch Albenpfade genannt oder Traumwege. Sie ermöglichen ähnlich wie Hyperlanes sichere, schnelle Reisen an ihnen entlang. Wobei sie einige besondere Eigenheiten haben, wie zum Beispiel das das Reisen entlang eines Pfades von Kreuzung zu Kreuzung besser geht als "zwischendurch aussteigen", so dass Systeme, die quasi 'nur von einem Pfad durchzogen werden' sehr schwer anzusteuern werden, während ein System an dem sich 5 oder mehr Pfade kreuzen eine sichere Sache ist...
-## Karmalfeld (Karmal)
-## Überlagerungsanker (Karmal)
-Dieser Antrieb nutzt die Verbindung aus, die zwischen allen Systemen mit ähnlichem Karmalfokus besteht. Fliegt man bestimmte Punkte in einem System mit hoher Karmalität an, dann kann man von diesen über eine Beeinflussung des eigenen Karmalitätsprofils, in ein andere System wechseln.
-Reisen entlang des Karmalgefälles sind dabei leicht, während Reisen das Gefälle hoch schwer sind. Das führt dazu, dass man zwar von A -> D leicht kommt, aber um von D nach A zu kommen besser über C und B reist, um nur kleinere Unterschiede überwinden zu müssen. Man kann mit diesem Antrieb auch extreme Distanzen überwinden, ohne von ihnen etwas wahrzunehmen, kann aber eventuell nie in sein Nachbarsystem reisen (zumindest nicht mit diesem Antrieb), da sein Karmalfokus völlig woanders liegt. (Ist zwar unwahrscheinlich, wenn man einen Starken Glauben hat, da dieser dann den Fokus der Nachbarsysteme beeinflusst, wenn dort aber ebenfalls eine Glaubensgemeinschaft lebt, dann kann diese dagegen Arbeiten)
+## Immaterium-Reise (Karmal)
+Zwischen der Realität, dem Limbus und einer kaum ergründeten psionischen Ebene existiert eine sie alle verbindende Ebene. Es ist unklar, ob dieser Raum eine selbstständige, eigene Existenz aufweist oder einfach nur die Summe der Verbindungen zwischen den drei Mutter-Dimensionen ist. Auf jeden Fall wird diese Ebene - oft auch Immaterium  genannt- fast ausschließlich durch psionische, telepathische und karmale Kräfte beeinflusst.
+
+Systeme mit großer karmaler Kraft bilden wie Leuchttürme mächtige Anlaufstellen in den oft verwirrenden Strömungen von bizarrer Kraft im Immaterium, zwischen den Orten mit karmaler Kraft scheinen arterienartige Geflechte von relativ stabilen Verbindungen zu laufen, die man als Route nutzen kann. Dazu kommen dann schmale Verflechtungen mit den schwächeren Systemen. Dennoch kann man diese Pfade auch verlassen und frei durchs Immaterium reisen, wobei man dann einer noch höheren Gefahr ausgesetzt ist mit einer der verdrehten Kreaturen in Kontakt zu geraten, die wild durchs Immaterium reisen.
+
+Kurioserweise scheinen die Monster des Immaterium sich vielerorts in den Sagen und Legenden von intelligenten Völkern wiederzufinden. Forscher streiten sich immer noch darüber, ob die Wesen im Immaterium ihre Gestalt den Vorstellungen der Besatzung anpassen oder ob die Verbindnungen des Immaterium in den traum-verbundenen Limbus Ursache für diese Ähnlichkeiten sind.
+
+Das Immaterium bietet auf jeden Fall eine potentiell starke Methoden für ÜLG-Reisen dar.
 # ULG (Unterlichtgeschwindigkeit)
 ## Thruster-Antriebe (NaWi)
 Der Klassiker schlechthin... Ein Düsentriebwerk, dass Materie (oder ähnliches) hinausschleudert und so das Fahrzeug nach vorne schiebt.
