@@ -21,5 +21,14 @@ Vielleicht könnte man mehr über den Nether herausfinden, wenn man die Aufzeich
 # Zwischenebenen
 ## Der Hyperraum
 Die Hyperlanes verlaufen alle durch den Hyperraum und es gibt die große Hoffnung aller Völker, die Hyperlanes nutzen, dass man vielleicht irgendwann in der Lage sein wird frei durch den Hyperraum zu reisen, sowie es andere Völker auch durch das Immaterium können. Aber da der Hyperraum beträchtlich instabiler und unvorhersehbarer zu sein scheint ist das ferne Zukunftsmusik ... oder wildes Träumen.
+Darüber hinaus scheint der Hyperraum auch eine verquere Verbindung zwischen der goldenen Leere und der Realität zu sein, da offenbar sogar einige wenige Hyperlanes in die goldene Leere zu führen scheinen. Bisher ist es aber niemanden offiziell gelungen diese Gerüchte zu bestätigen (oder aber zu widerlegen...). Würde das stimmen, dann könnte es die Leeren-Industrie revolutionieren...
 ## Das Immaterium
+Diese Ebene ist womöglich gar keine eigene Ebene, sondern womöglich nicht mehr als Menge von Verbindungen zwischen der Realität, dem Limbus und dem Nether. So genau scheint es auf jeden Fall niemand zu wissen. 
+
+Orte mit großer karmaler Macht wirken im Immaterium wie Leuchtürme und zwischen ihnen verlaufen Tunnel, welche ruhiger und stabiler sind als der Rest des Immaterium. Dabei verlaufen besonders große und sichere Verbindungen primär zwischen jenen Orten, bei denen die gleichen Aspekte stark sind, gleichzeitig gehen von diesen großen Schlagadern kleinere Kapillaren zu den schwächeren Orten.
+
+Abseits der Adern ist das Immaterium ein von stetigen Strömungen und Unruhen erschütteter Raum. Zusätzlich wird das Reisen dort auch noch von schreckenerregenden Monstern erschwert, welche bei weitem nicht nur physisch gefährlich sind, sondern auch die Seelen ihrer Beute jagen und schon so manches ungeschütztes Erkundungsschiff seiner Mannschaft beraubte.
 ## Der Astralraum
+Von einem unbekannten Ort aus durchzieht ein Netz von immer feiner werden Flüssen von Magie die Welt. Kleine dünne Flüsse wachsen aus Größeren, wandern zwischen Systemen und kreuzen sich mal hie, mal da. Wo immer sich Pfade kreuzen, kann man als geschickter Zauberweber einen Albenstern (auch "Astralriss", "Arkane Brücke") öffnen. So kann man dann mit seinem Schiff in den Pfad 'eintauchen', wodurch man entrückt wird und um sich die gold-blaue Astralebene in all ihrer Leuchtkraft bestaunen kann.
+
+Auch wenn manch ein Magier davon träumt den Astralraum einmal erkunden zu können, so muss er jedoch schnell einsehen, dass dieser Raum nur dort stabil genug ist, wo die Pfade verlaufen, ansonsten ist er so eng an die Realität gebunden, dass er kaum noch unterscheidbar ist.
