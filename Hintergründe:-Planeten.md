@@ -80,4 +80,4 @@ Einzig ihre Kolonisierungsregeln nach denen die wichtigsten, klügsten und geeig
 ### Grabwelt
 Grabwelten unterliegen dem Einfluss der Necron. Nach außen erscheinen sie tote Welten leergefegt von jeglicher Form von Leben. Und das ist ja auch nicht zu weit hergeholt, doch in den tausenden Nekropolen auf diesen Welt ruhen die Necron und ihre untoten Diener in stetiger Stase nur auf einen Grund zum Erwachen wartend.
 
-_"Der Kurator-Orden rät dringend davon ab Expeditionen auf Grabwelten zu entsenden.  Trotz ihres hohen wissenschaftlichen und kulturellen Werts, gelten die Gefahren für alles Lebens als zu groß. Alle bisher unbekannten Grabwelten sind umgehend dem Kurator-Orden und dem Zitadellen-Rat zu melden._ - Meldung des Kurator-Ordens betreffend Grabwelten in Auragis.
+_"Der Kurator-Orden rät dringend davon ab Expeditionen auf Grabwelten zu entsenden.  Trotz ihres hohen wissenschaftlichen und kulturellen Werts, gelten die Gefahren für alles Lebens als zu groß. Alle bisher unbekannten Grabwelten sind umgehend dem Kurator-Orden und dem Zitadellen-Rat zu melden._ - Meldung des Kurator-Ordens betreffend Grabwelten in Auriga
