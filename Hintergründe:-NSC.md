@@ -17,6 +17,11 @@ Aus der Hochkultur der Orokin entstand diese Organisation die sich der kulturell
 Die Liga ist der jüngste Zitadellen-Orden und wohl auch noch nicht ganz fertig in seiner Entwicklung. Regelmäßig verändern sich gewaltige Teile seiner Struktur. Insbesondere seine Rolle in der Akademie ist noch nicht klar und scheint sich alle paar Jahrzehnte zu verschieben.
 
 # NSC-Nationen
+## Kleine Nationen
+### Askarion
+Die Askarier sind ein Volk magisch-begabter von Hominiden, welche eine aufstrebende interstellare Monarchie gebildet haben. Sie stehen zwar noch am Anfang in vielen ihrer Forschungsfelder, zeigen jetzt jedoch schon erschreckend schnelle Fortschritte. Es ist anzunehmen, dass sie viel Wissen aus der Vielzahl an Orokin-Relikten ziehen, die sie stets aggressiv akquirieren...
+### Weskarion
+Weskarion ist eine Nation, die sich aus einigen Askarion-Kolonien entwickelte, welche sich aggressiv in einem blutigen Freiheitskrieg von ihrer alten Heimat lösten und nun ein föderalistischer Staatenbund ist. Sie verfolgen ähnlich aggressiv ihre Interessen im Bezug auf Orokin-Artefakte und sehen sich genauso wie ihre ehemalige Vaternation als Erben der Orokin an.
 ## Große Nationen
 ### Meshtargar Konglomerat
 Diese Nation von Terranern ist eine der stärksten Nationen auf der galaktischen Bühne. Die Gesellschaft im Konglomerat ist stark gespalten und zerteilt, da Klone und Halb-Klone die gesellschaftliche Basis bilden, in der ein strenges Kastensystem vorherrscht. Die Menschen dieser Ebene werden mit einem Zweck geboren auf den sie ihre gesamte Jugend vorbereitet werden, um ihn dann bis zu ihrem Tode auszuüben. Der wichtigste und größte Bereich, der von Klonen geführt wird, ist aber das Militär. Das gesamte Militär einschließlich jeglicher Führungspositionen und der Planung neuer Waffen, Schiffe usw. wird von Klonen verschiedener Qualität ausgeführt.
