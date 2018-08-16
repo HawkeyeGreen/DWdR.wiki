@@ -1,0 +1,2 @@
+# Grundlagen
+Ein Planet bietet Platz. So weit so gut. Dieser Platz - diese _Fläche_ - ist aber nicht ungeformt (außer vielleicht bei einem öden Steinplaneten?), sondern ist aufgeteilt in einzelnen _Regionen_. Solch eine Region charakterisiert sich durch eine Kombination von _Relief_, _Klima_, _Vegetation_ und eventuell speziellen Modifikatoren wie zum Beispiel einer hohen Hintergrundstrahlung.
