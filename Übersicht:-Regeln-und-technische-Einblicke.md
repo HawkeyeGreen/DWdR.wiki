@@ -3,3 +3,4 @@
 ### [Technologien kombinieren](https://github.com/HawkeyeGreen/DWdR/wiki/Kombinieren-verschiedener-technologischer-Klassen)
 ### [Technische Einblicke](https://github.com/HawkeyeGreen/DWdR/wiki/Technische-Einblick)
 ### [Forschungsregeln](https://github.com/HawkeyeGreen/DWdR/wiki/Regelwerk:-Technologien-und-Forschung)
+### [Planetennutzung](https://github.com/HawkeyeGreen/DWdR/wiki/Regelwerk:-Nutzung-von-Planeten)
