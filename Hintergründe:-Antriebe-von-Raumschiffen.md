@@ -6,7 +6,7 @@ Alle drei Antriebe verwenden grundsätzliche diese Theorie irgendwie mit. Dennoc
 
 # ÜLG (Überlichtgeschwindigkeit)
 ## Hyperlane (NaWi)
-Diese Antriebe bringen Schiffe in das Hyperlane-Netzwerk. Dabei verlässt das Schiff seine ursprüngliche ebene der Existenz und reist physisch im Hyperraum. Das funktioniert aber nur auf den festgelegten Hyperlanes, so dass Schiffe mit diesem Antrieb einen zusätzlichen ÜLG-Antrieb für Reisen innerhalb eines Systems brauchen. Dafür ist das Reisen auf Hyperlanes extrem effizient.
+Diese Antriebe bringen Schiffe in das Hyperlane-Netzwerk. Dabei verlässt das Schiff seine ursprüngliche Ebene der Existenz und reist physisch im Hyperraum. Das funktioniert aber nur auf den festgelegten Hyperlanes, so dass Schiffe mit diesem Antrieb einen zusätzlichen ÜLG-Antrieb für Reisen innerhalb eines Systems brauchen. Dafür ist das Reisen auf Hyperlanes extrem effizient.
 ## Warp (NaWi)
 Mit Hilfe eines Warp-Kerns kann ein Raumschiff eine Energieblase erzeugen, die das Reisen mit ÜLG ermöglicht. Dieser Antrieb zählt zu den ÜLG-Antrieben, die neben Hyperlane einen Systemssprung ermöglichen. Allerdings benötigen Warp-Systeme hohe Mengen an Energie und es müssen starke Deflektorschilde genutzt werden, um zu verhindern, dass das Schiff von kleinen Steinchen durchsiebt wird.
 ## EVM (Energieverzerrungsfeldmatrix) (NaWi)
