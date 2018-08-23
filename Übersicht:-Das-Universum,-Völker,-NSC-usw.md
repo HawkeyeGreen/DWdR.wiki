@@ -4,3 +4,4 @@
 ### [Die Ebenen](https://github.com/HawkeyeGreen/DWdR/wiki/Hintergr%C3%BCnde:-Die-jenseitigen-Ebenen)
 ### [Völker (Rassen/ Arten)](https://github.com/HawkeyeGreen/DWdR/wiki/V%C3%B6lker-der-Galaxie)
 ### [Planeten](https://github.com/HawkeyeGreen/DWdR/wiki/Hintergr%C3%BCnde:-Planeten)
+### [Typen von Maschinenwesen](https://github.com/HawkeyeGreen/DWdR/wiki/Maschinenwesen:-Typen-von-Maschinenwesen)
