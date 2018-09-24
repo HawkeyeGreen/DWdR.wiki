@@ -5,10 +5,17 @@ Dabei hängen einige Technologien enger miteinander und formen zusammenhängende
 
 Wann immer ihr eine Tech erforscht, könnt ihr _Durchbrüche_ und _Ausprägungen_ erhalten. Ein Durchbruch kann auf verschiedene Arten eingesetzt werden, um eure Forschung weiterzubringen oder ganze Technologiegruppen zu modifizieren. Mit Hilfe von Ausprägungen wiederum verändert ihr stets nur die Technologie oder den Technologiepfad, bei dem sie dabei waren.
 
-Verschiedene Technologien haben unterschiedlich viele Durchbrüche und Ausprägungen an sich gebunden, wobei generell die Kerntechnologien stets deutlich mehr an sich gebunden haben als normale Technologien.
+Verschiedene Technologien haben unterschiedlich viele Durchbrüche und Ausprägungen an sich gebunden haben, wobei generell die Kerntechnologien stets deutlich mehr an sich haben als normale Technologien.
 ## Durchbrüche
+Durchbrüche sind mächtige Modifikatoren, die ganze Gruppen von Technologien für den Rest des Spiels beeinflussen. Ein Durchbruch kann Teile des Tech-Baumes verschließen und andere ermöglichen. Durchbrüche symbolisieren besondere Wendepunkte in der Forschung, die auch die Denkweisen eurer Wissenschaftler prägen.
 ## Ausprägungen
+Ausprägungen betreffen immer nur die eigentliche Tech an die sie gebunden waren und stellen verschiedene Umsetzungen einer Idee dar. So stellen sie bei Schiffsklassen-Techs in der Regel verschiedene Designstile dar, so dass man neben den Klasseneigenschaften auch noch Stilrichtungen angepasst an seinen Spielstil vorfindet.
 # Forschung
+Eure Wissenschaftler, Forschungsstationen, Wissenschaftsgebäude und Forschungszonen generieren eine handvoll verschiedener Forschungserträge. Diese Erträge lassen sich in drei Gruppen einteilen, die für unterschiedliche Zwecke eingesetzt werden.
+1. Allgemeine Forschung: Die Hälfte dieses Ertrages wird auf alle laufenden Forschungsprojekte aufgeteilt. Der Rest wandert in die Aufdeckung neuer Techs und der schrittweisen Erhöhung eurer maximal erforschbaren Technologien.
+2. Oberklassen/Gruppen-Erträge: Die Erträge aus dieser Gruppe von Erträgen gehen in alle laufenden Forschungsprojekte der entsprechenden Oberklasse oder Gruppe von Technologien. Beispiele wären Biologie-Ertrag oder Waffenforschungsertrag.
+3. Spezifische Erträge: Dies sind Erträge, die für sehr spezifische Gruppen von Techs wie Unterklassen genutzt werden. 
 ## Oberklassen
+Die Oberklassen sind in früheren Versionen des Regelwerks einmal die Tech-Bäume gewesen. Nun sind es solche Tech-Gruppen wie Biologie, Elementmagie und Kultur. Innerhalb der Oberklassen finden sich dann wiederum die einzelnen Ketten und Netze von eng miteinander verknüpften Technologien wie zum Beispiel Laserwaffen oder Genetik, die sich dann wiederum in kleinere Abschnitte einteilen lassen.
 ## Unterklassen
 ## Spezialisierungen
