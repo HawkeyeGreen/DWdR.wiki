@@ -15,6 +15,8 @@ Eure Wissenschaftler, Forschungsstationen, Wissenschaftsgebäude und Forschungsz
 1. Allgemeine Forschung: Die Hälfte dieses Ertrages wird auf alle laufenden Forschungsprojekte aufgeteilt. Der Rest wandert in die Aufdeckung neuer Techs und der schrittweisen Erhöhung eurer maximal erforschbaren Technologien.
 2. Oberklassen/Gruppen-Erträge: Die Erträge aus dieser Gruppe von Erträgen gehen in alle laufenden Forschungsprojekte der entsprechenden Oberklasse oder Gruppe von Technologien. Beispiele wären Biologie-Ertrag oder Waffenforschungsertrag.
 3. Spezifische Erträge: Dies sind Erträge, die für sehr spezifische Gruppen von Techs wie Unterklassen genutzt werden. 
+
+Die meisten Quellen, die ihr nutzt, werden mehr als nur einen Ertrag parallel erwirtschaften. So generieren Forschungsteam auch beim Erforschen eines Projektes parallel einen gewissen Zusatzertrag, der dann in euren Gesamtpool fließen. Dadurch unterstützen sie lustigerweise auch ihr eigenes Forschungsprojekt zusätzlich.
 ## Oberklassen
 Die Oberklassen sind in früheren Versionen des Regelwerks einmal die Tech-Bäume gewesen. Nun sind es solche Tech-Gruppen wie Biologie, Elementmagie und Kultur. Innerhalb der Oberklassen finden sich dann wiederum die einzelnen Ketten und Netze von eng miteinander verknüpften Technologien wie zum Beispiel Laserwaffen oder Genetik, die sich dann wiederum in kleinere Abschnitte einteilen lassen.
 ## Unterklassen
