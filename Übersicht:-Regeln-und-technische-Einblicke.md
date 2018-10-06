@@ -2,6 +2,7 @@
 ### [Issues](https://github.com/HawkeyeGreen/DWdR/wiki/Issues-im-Rundenspiel---Jede-Runde-etwas-neues-im-Staate)
 ### [Technologien kombinieren](https://github.com/HawkeyeGreen/DWdR/wiki/Kombinieren-verschiedener-technologischer-Klassen)
 ### [Technische Einblicke](https://github.com/HawkeyeGreen/DWdR/wiki/Technische-Einblick)
+### [Technische Einblicke: Generierung des Universums](https://github.com/HawkeyeGreen/DWdR/wiki/Technische-Einblicke:-Generierung-des-Universums)
 ### [Forschungsregeln](https://github.com/HawkeyeGreen/DWdR/wiki/Regelwerk:-Technologien-und-Forschung)
 ### [Planetennutzung](https://github.com/HawkeyeGreen/DWdR/wiki/Regelwerk:-Nutzung-von-Planeten)
 ### [Bevölkerung](https://github.com/HawkeyeGreen/DWdR/wiki/Bev%C3%B6lkerung)
