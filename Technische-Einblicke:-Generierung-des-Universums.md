@@ -1,0 +1,1 @@
+Die Erzeugung der Spielwelt obliegt einer Vielzahl von einzelnen Programmteilen, die jeweils sehr spezialisierte Aufgaben wahrnehmen.
